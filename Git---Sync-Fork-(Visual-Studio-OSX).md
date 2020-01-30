@@ -33,3 +33,6 @@ Update your remote repository (github)<br>
 Next, switch to the branch you want to work on.
 
 Version Control > Manage branches and remotes > Remote sources > origin > select <homeworkbranch> track in local branch > Branches > Select the current <homeworkbranch> and tap Switch to Branch
+
+Additional resources:
+https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork
